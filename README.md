@@ -27,11 +27,11 @@ AI agents **inside** Nextflow pipelines, in your own cloud account, with evals a
 
 #### 📡 Latest pings
 <!--PINGS:START-->
-- [`pingedbrain/rig-contrib`](https://github.com/pingedbrain/rig-contrib/pull/62) Test the Host allowlist and the session, context and window caps
-- [`pingedbrain/rig-contrib`](https://github.com/pingedbrain/rig-contrib/pull/61) ci(examples): assert an output marker for each keyless example
-- [`pingedbrain/rig-contrib`](https://github.com/pingedbrain/rig-contrib/pull/60) test: cover AgentCore settle and swarm agent timeouts, de-flake MCP cancel
-- [`pingedbrain/rig-contrib`](https://github.com/pingedbrain/rig-contrib/pull/59) fix(examples): short failure output, rate-limit hint, OTLP in agentcore serve
-- [`pingedbrain/rig-contrib`](https://github.com/pingedbrain/rig-contrib/pull/58) feat(rig-a2a): opt-in Host allowlist on A2aServer
+- [`pingedbrain/baqueano`](https://github.com/pingedbrain/baqueano/pull/36) feat(a2a): baqueano-a2a client with A2A v1.0 and v0.3 negotiation
+- [`pingedbrain/rig-contrib`](https://github.com/pingedbrain/rig-contrib/pull/86) chore: release 0.47.7
+- [`pingedbrain/rig-contrib`](https://github.com/pingedbrain/rig-contrib/pull/85) feat(rig-a2a): expose activated extensions to the agent run
+- [`pingedbrain/baqueano`](https://github.com/pingedbrain/baqueano/pull/35) docs: rename planned nf-evals, nf-otel and NF-AgentBench to baqueano-*
+- [`pingedbrain/baqueano`](https://github.com/pingedbrain/baqueano/pull/34) feat(modules): v1alpha1 agent module contract and offline checker
 <!--PINGS:END-->
 
 <sub>Updated daily by a GitHub Action from my merged PRs.</sub>
