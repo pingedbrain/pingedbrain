@@ -21,9 +21,9 @@ Six companion crates for [Rig](https://github.com/0xPlaygrounds/rig), the Rust L
 | [`rig-otel`](https://crates.io/crates/rig-otel) | OpenTelemetry in one call: spans, GenAI metrics, cross-process traces |
 | [`rig-evals`](https://crates.io/crates/rig-evals) | Evaluate agents: datasets, LLM judges, pass-rate gates for CI, JUnit reports |
 
-#### 🧬 Now building: [nf-agents](https://github.com/pingedbrain/nf-agents)
+#### 🧭 Now building: [baqueano](https://github.com/pingedbrain/baqueano)
 
-AI agents **inside** Nextflow pipelines, in your own cloud account, with evals and lineage. Rust lineage tooling exposed over MCP, nf-core-compatible agent modules, and `nf-llm-replay` so PR tests need no API keys. <sub>Work in progress.</sub>
+AI agents **inside** Nextflow pipelines, in your own cloud account, with evals and lineage. [`baqueano-lineage`](https://crates.io/crates/baqueano-lineage) reads Nextflow's lineage store, [`baqueano-mcp`](https://crates.io/crates/baqueano-mcp) exposes it to agents as read-only MCP tools, and [`baqueano-replay`](https://crates.io/crates/baqueano-replay) records model calls once so PR tests need no API keys. <sub>Work in progress · [site](https://lisandropintos.dev/baqueano/)</sub>
 
 #### 📡 Latest pings
 <!--PINGS:START-->

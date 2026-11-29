@@ -34,7 +34,7 @@
     <text x="28" y="170" class="l">64 bytes from <tspan class="host">ministack</tspan>:  merged_prs=<tspan class="acc">15</tspan> stars=<tspan class="acc">5.2k</tspan><set attributeName="opacity" to="1" begin="2.3s" fill="freeze"/></text>
     <text x="28" y="192" class="l">64 bytes from <tspan class="host">rig-*</tspan>:      crates=<tspan class="acc">6</tspan> published=<tspan class="acc">crates.io</tspan><set attributeName="opacity" to="1" begin="2.6s" fill="freeze"/></text>
     <text x="28" y="214" class="l">64 bytes from <tspan class="host">microburst</tspan>: faults=<tspan class="acc">injected</tspan> retries=<tspan class="acc">tested</tspan><set attributeName="opacity" to="1" begin="2.9s" fill="freeze"/></text>
-    <text x="28" y="236" class="l">64 bytes from <tspan class="host">nf-agents</tspan>:  pipelines=<tspan class="acc">nextflow</tspan> status=<tspan class="acc">wip</tspan><set attributeName="opacity" to="1" begin="3.2s" fill="freeze"/></text>
+    <text x="28" y="236" class="l">64 bytes from <tspan class="host">baqueano</tspan>:   pipelines=<tspan class="acc">nextflow</tspan> status=<tspan class="acc">wip</tspan><set attributeName="opacity" to="1" begin="3.2s" fill="freeze"/></text>
     <text x="28" y="264" class="l dim">--- <tspan class="acc">7,857</tspan> contributions transmitted, 0% packet loss ---<set attributeName="opacity" to="1" begin="3.5s" fill="freeze"/></text>
   </g>
   <rect x="28" y="272" width="8" height="14" fill="#2dd4bf" opacity="0">
@@ -67,7 +67,7 @@
       <animate attributeName="opacity" values="1;0" dur="4s" begin="0.2s" repeatCount="indefinite"/></g>
     <g opacity="0"><circle cx="35" cy="55" r="4" fill="#2dd4bf"/><text x="10" y="74" class="tag">microburst</text>
       <animate attributeName="opacity" values="1;0" dur="4s" begin="1.14s" repeatCount="indefinite"/></g>
-    <g opacity="0"><circle cx="-40" cy="50" r="4" fill="#2dd4bf"/><text x="-92" y="70" class="tag">nf-agents</text>
+    <g opacity="0"><circle cx="-40" cy="50" r="4" fill="#2dd4bf"/><text x="-92" y="70" class="tag">baqueano</text>
       <animate attributeName="opacity" values="1;0" dur="4s" begin="1.93s" repeatCount="indefinite"/></g>
     <g opacity="0"><circle cx="-85" cy="10" r="4" fill="#2dd4bf"/><text x="-104" y="28" class="tag">archdiagram</text>
       <animate attributeName="opacity" values="1;0" dur="4s" begin="2.43s" repeatCount="indefinite"/></g>
