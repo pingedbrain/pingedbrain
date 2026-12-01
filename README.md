@@ -27,11 +27,11 @@ AI agents **inside** Nextflow pipelines, in your own cloud account, with evals a
 
 #### 📡 Latest pings
 <!--PINGS:START-->
+- [`pingedbrain/rig-contrib`](https://github.com/pingedbrain/rig-contrib/pull/89) chore: release 0.47.8
+- [`pingedbrain/rig-contrib`](https://github.com/pingedbrain/rig-contrib/pull/88) fix(rig-a2a): read RIG_MODEL in a2a_serve, share the extensions filter
+- [`pingedbrain/rig-contrib`](https://github.com/pingedbrain/rig-contrib/pull/87) docs: fix first examples and extended card note for live11 F1-F3, F6
 - [`pingedbrain/baqueano`](https://github.com/pingedbrain/baqueano/pull/36) feat(a2a): baqueano-a2a client with A2A v1.0 and v0.3 negotiation
 - [`pingedbrain/rig-contrib`](https://github.com/pingedbrain/rig-contrib/pull/86) chore: release 0.47.7
-- [`pingedbrain/rig-contrib`](https://github.com/pingedbrain/rig-contrib/pull/85) feat(rig-a2a): expose activated extensions to the agent run
-- [`pingedbrain/baqueano`](https://github.com/pingedbrain/baqueano/pull/35) docs: rename planned nf-evals, nf-otel and NF-AgentBench to baqueano-*
-- [`pingedbrain/baqueano`](https://github.com/pingedbrain/baqueano/pull/34) feat(modules): v1alpha1 agent module contract and offline checker
 <!--PINGS:END-->
 
 <sub>Updated daily by a GitHub Action from my merged PRs.</sub>
