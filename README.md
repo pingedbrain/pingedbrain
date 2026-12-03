@@ -10,16 +10,19 @@ I build developer tools for AWS and the agents that run on top of it: local emul
 
 #### 🦀 [rig-contrib](https://github.com/pingedbrain/rig-contrib): Rig, extended
 
-Six companion crates for [Rig](https://github.com/0xPlaygrounds/rig), the Rust LLM framework, all on crates.io and versioned with Rig:
+Nine companion crates for [Rig](https://github.com/0xPlaygrounds/rig), the Rust LLM framework, all on crates.io and versioned with Rig:
 
 | Crate | What it does |
 |---|---|
 | [`rig-a2a`](https://crates.io/crates/rig-a2a) | Serve Rig agents over A2A (v1.0 and v0.3 for Strands), call remote A2A agents as tools |
+| [`rig-ag-ui`](https://crates.io/crates/rig-ag-ui) | Serve Rig agents over AG-UI for CopilotKit and other clients, with frontend tools |
 | [`rig-mcp-server`](https://crates.io/crates/rig-mcp-server) | Serve Rig agents and tools over MCP, stdio or Streamable HTTP |
 | [`rig-multiagent`](https://crates.io/crates/rig-multiagent) | Swarms that hand off work and graphs of agents: streamed, human-in-the-loop, resumable |
 | [`rig-agentcore`](https://crates.io/crates/rig-agentcore) | Run a Rig agent on AWS Bedrock AgentCore Runtime |
+| [`rig-agentcore-tools`](https://crates.io/crates/rig-agentcore-tools) | Run Python, JS and TS in AgentCore Code Interpreter, not on the host |
 | [`rig-otel`](https://crates.io/crates/rig-otel) | OpenTelemetry in one call: spans, GenAI metrics, cross-process traces |
 | [`rig-evals`](https://crates.io/crates/rig-evals) | Evaluate agents: datasets, LLM judges, pass-rate gates for CI, JUnit reports |
+| [`rig-web`](https://crates.io/crates/rig-web) | Web fetch and search tools (Tavily, Brave, SearXNG) behind an SSRF guard |
 
 #### 🧭 Now building: [baqueano](https://github.com/pingedbrain/baqueano)
 
