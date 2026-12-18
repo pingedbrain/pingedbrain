@@ -30,11 +30,11 @@ AI agents **inside** Nextflow pipelines, in your own cloud account, with evals a
 
 #### 📡 Latest pings
 <!--PINGS:START-->
+- [`pingedbrain/rig-contrib`](https://github.com/pingedbrain/rig-contrib/pull/144) test(rig-agentcore): a stalled bounded /ws run stops on client disconnect
+- [`pingedbrain/rig-contrib`](https://github.com/pingedbrain/rig-contrib/pull/143) test(rig-ag-ui): stop the concurrency-limit test from flaking
+- [`pingedbrain/rig-contrib`](https://github.com/pingedbrain/rig-contrib/pull/141) fix(deps): bump serde and serde_json past yanked versions and advisories
 - [`pingedbrain/rig-contrib`](https://github.com/pingedbrain/rig-contrib/pull/137) chore: release 0.47.14
 - [`pingedbrain/rig-contrib`](https://github.com/pingedbrain/rig-contrib/pull/136) ci: shared interop setup and per-crate example scripts
-- [`pingedbrain/rig-contrib`](https://github.com/pingedbrain/rig-contrib/pull/135) ci: release script and tag-triggered publish workflow (off until trusted publishing is configured)
-- [`pingedbrain/rig-contrib`](https://github.com/pingedbrain/rig-contrib/pull/134) refactor(rig-otel, rig-evals, rig-agentcore-tools): split long functions and share duplicated logic
-- [`pingedbrain/rig-contrib`](https://github.com/pingedbrain/rig-contrib/pull/133) refactor(rig-a2a, rig-ag-ui): split the long run functions into steps
 <!--PINGS:END-->
 
 <sub>Updated daily by a GitHub Action from my merged PRs.</sub>
